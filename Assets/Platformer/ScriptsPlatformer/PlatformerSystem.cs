@@ -45,7 +45,7 @@ public class PlatformerSystem : MonoBehaviour
         }
         else
         {
-            loadedScene = "YouLosePlatformer";
+            loadedScene = "GameOverPlatformer";
         }
         SceneManager.LoadSceneAsync(loadedScene);
     }
