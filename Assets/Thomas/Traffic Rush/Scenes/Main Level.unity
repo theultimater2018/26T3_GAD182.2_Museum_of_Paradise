@@ -1172,6 +1172,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.r
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1756,7 +1768,6 @@ GameObject:
   m_Component:
   - component: {fileID: 387112925}
   - component: {fileID: 387112924}
-  - component: {fileID: 387112923}
   m_Layer: 0
   m_Name: arrow
   m_TagString: Untagged
@@ -1764,20 +1775,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &387112923
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 387112922}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 19bcbe457fd5b7842a6c287aa3159a8d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  arrow: {fileID: 387112922}
-  arrowTimer: 5
 --- !u!212 &387112924
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2016,6 +2013,7 @@ GameObject:
   - component: {fileID: 397209297}
   - component: {fileID: 397209296}
   - component: {fileID: 397209295}
+  - component: {fileID: 397209298}
   m_Layer: 11
   m_Name: Green Car Up
   m_TagString: car
@@ -2157,6 +2155,103 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!82 &397209298
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 397209293}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 36188d1c6e06bfa4fa0852a0079997c6, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &405463560
 GameObject:
   m_ObjectHideFlags: 0
@@ -2168,7 +2263,6 @@ GameObject:
   - component: {fileID: 405463563}
   - component: {fileID: 405463562}
   - component: {fileID: 405463565}
-  - component: {fileID: 405463561}
   - component: {fileID: 405463564}
   m_Layer: 0
   m_Name: Main Camera
@@ -2177,14 +2271,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!81 &405463561
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 405463560}
-  m_Enabled: 1
 --- !u!20 &405463562
 Camera:
   m_ObjectHideFlags: 0
@@ -3024,7 +3110,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!61 &521427143
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3082,7 +3168,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d38f5cbe5edc7404e9b4f9ec0dde49f1, type: 3}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -3091,7 +3177,7 @@ AudioSource:
   Spatialize: 0
   SpatializePostEffects: 0
   Priority: 128
-  DopplerLevel: 1
+  DopplerLevel: 1.09
   MinDistance: 1
   MaxDistance: 500
   Pan2D: 0
@@ -4695,6 +4781,7 @@ GameObject:
   - component: {fileID: 682656495}
   - component: {fileID: 682656494}
   - component: {fileID: 682656497}
+  - component: {fileID: 682656498}
   m_Layer: 5
   m_Name: Tutorial/Timer Manager
   m_TagString: Untagged
@@ -4764,6 +4851,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerScript: {fileID: 682656495}
+--- !u!114 &682656498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682656493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19bcbe457fd5b7842a6c287aa3159a8d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  arrow: {fileID: 387112922}
+  arrow2: {fileID: 1766227580}
+  arrowTimer: 5
+  isArrowActive: 1
 --- !u!1 &699894523
 GameObject:
   m_ObjectHideFlags: 0
@@ -9692,6 +9795,7 @@ GameObject:
   - component: {fileID: 1047858065}
   - component: {fileID: 1047858064}
   - component: {fileID: 1047858070}
+  - component: {fileID: 1047858071}
   m_Layer: 10
   m_Name: Player
   m_TagString: Player
@@ -9973,6 +10077,14 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!81 &1047858071
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1047858063}
+  m_Enabled: 1
 --- !u!1 &1059299562
 GameObject:
   m_ObjectHideFlags: 0
@@ -11520,6 +11632,18 @@ PrefabInstance:
     - target: {fileID: 3988292982693308059, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.r
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13327,6 +13451,18 @@ PrefabInstance:
     - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
       propertyPath: InitialModule.startSize.scalar
       value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.r
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -27619,6 +27755,18 @@ PrefabInstance:
       propertyPath: InitialModule.startLifetime.scalar
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250760853676514928, guid: e33af08b1f7e24746a48a20ad62f08d8, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.r
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -27712,9 +27860,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1766227581}
   - component: {fileID: 1766227583}
-  - component: {fileID: 1766227582}
   m_Layer: 0
-  m_Name: arrow (1)
+  m_Name: arrow 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27735,20 +27882,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1159839394}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1766227582
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1766227580}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 19bcbe457fd5b7842a6c287aa3159a8d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  arrow: {fileID: 1766227580}
-  arrowTimer: 5
 --- !u!212 &1766227583
 SpriteRenderer:
   m_ObjectHideFlags: 0
