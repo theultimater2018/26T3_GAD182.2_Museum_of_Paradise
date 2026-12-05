@@ -1,14 +1,19 @@
 using UnityEngine;
 using System.Collections.Generic;
 using System.Collections;
+using System.IO;
 
 
 public class SpawnPointManager : MonoBehaviour
 {
- [SerializeField] private List<Transform> spawnPoints = new List<Transform>();
- [SerializeField] private GameObject spawnPrefab;
+ 
+ [SerializeField] public GameObject spawnPrefab;
+ 
+    
+   
 
-
-
-
+   void Update()
+   {
+        Instantiate(spawnPrefab, new Vector3(5, 1, -9), Quaternion.identity);
+   }
 }
