@@ -54365,7 +54365,7 @@ MonoBehaviour:
   moveSpeed: 0.003
   playerStatsScript: {fileID: 1150446211}
   playerMatsScript: {fileID: 1150446212}
-  damage: 0
+  damage: 5
 --- !u!19719996 &427754915
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -139857,6 +139857,7 @@ GameObject:
   - component: {fileID: 1150446207}
   - component: {fileID: 1150446206}
   - component: {fileID: 1150446213}
+  - component: {fileID: 1150446214}
   - component: {fileID: 1150446205}
   - component: {fileID: 1150446204}
   - component: {fileID: 1150446210}
@@ -140037,7 +140038,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0022892952, y: -0.07716346}
+  m_Offset: {x: -0.0022892952, y: -0.0077011585}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -140047,7 +140048,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.6840601, y: 1.1543269}
+  m_Size: {x: 0.6840601, y: 0.9085374}
   m_EdgeRadius: 0
 --- !u!212 &1150446207
 SpriteRenderer:
@@ -140197,7 +140198,7 @@ CapsuleCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1150446203}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 6200000, guid: 93024822d30ed884cbb94cc7cecf8caf, type: 2}
@@ -140227,6 +140228,52 @@ CapsuleCollider2D:
   m_Offset: {x: 0.0002662979, y: -0.6317008}
   m_Size: {x: 0.35968924, y: 0.35968924}
   m_Direction: 1
+--- !u!61 &1150446214
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1150446203}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 6200000, guid: 93024822d30ed884cbb94cc7cecf8caf, type: 2}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.0052843094, y: -0.5395515}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.1875, y: 1.3125}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.56398964, y: 0.1371026}
+  m_EdgeRadius: 0
 --- !u!1 &1169033554
 GameObject:
   m_ObjectHideFlags: 0
