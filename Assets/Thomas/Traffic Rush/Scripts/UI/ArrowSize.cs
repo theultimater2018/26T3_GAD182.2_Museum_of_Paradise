@@ -7,8 +7,11 @@ namespace TrafficRush
     {
 
         public GameObject arrow;
+        public GameObject arrow2;
 
         public float arrowTimer = 5f;
+
+        public bool isArrowActive = true;
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
@@ -28,8 +31,12 @@ namespace TrafficRush
 
             if (arrowTimer <= 0)
             {
-                arrow.SetActive(false);
+                arrowTimer = 5f;
             }
+
+
+            ArrowOnOff();
+       
         }
 
         public void ArrowSizes()
@@ -69,6 +76,25 @@ namespace TrafficRush
             if (arrowTimer <= 0.5f)
             {
                 arrow.transform.localScale = new Vector3(1f, 1f, 1f);
+            }
+        }
+
+
+        private void ArrowOnOff()
+        {
+            if (Keyboard.current.tabKey.wasPressedThisFrame && isArrowActive == false)
+            {
+                arrow.SetActive(true);
+                arrow2.SetActive(true);
+                isArrowActive = true;
+            }
+
+
+            else if (Keyboard.current.tabKey.wasPressedThisFrame && isArrowActive == true)
+            {
+                arrow.SetActive(false);
+                arrow2.SetActive(false);
+                isArrowActive = false;
             }
         }
     }
