@@ -1,19 +1,22 @@
 using UnityEngine;
 using System.Collections.Generic;
 using System.Collections;
-using System.IO;
+
 
 
 public class SpawnPointManager : MonoBehaviour
 {
- 
+ public GameObject[] spawnPositions;
  [SerializeField] public GameObject spawnPrefab;
  
-    
-   
+ void Start()
+ {
+    int randomNumber = Random.Range(0, spawnPositions.Length);
 
-   void Update()
-   {
-        Instantiate(spawnPrefab, new Vector3(5, 1, -9), Quaternion.identity);
-   }
+    GameObject randomPositionObject = spawnPositions[randomNumber];
+
+     Instantiate(spawnPrefab , randomPositionObject.transform.position , Quaternion.Euler(new Vector3(0, 45, 0)));
+ }
+
+
 }

@@ -17,7 +17,7 @@ public class TickTokTickTok : MonoBehaviour
         else
         {
             timeValue = 0;
-            LoadScene("WakeUp", LoadSceneMode.Additive);
+            // load lose screen
         }
 
         DisplayTimer(timeValue);
