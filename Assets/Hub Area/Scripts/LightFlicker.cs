@@ -1,45 +1,23 @@
+using System.Collections;
+using Unity.Hierarchy;
 using UnityEngine;
 
 public class LightFlicker : MonoBehaviour
 {
-    private Light flickerLight;
-
-    [Header("Intensity Range")]
-    public float minIntensity = 0.5f;
-    public float maxIntensity = 2f;
-
-    [Header("Flicker Speed")]
-    public float flickerSpeed = 0.05f;
-
     [Header("Object")]
-    public GameObject targetObject;
+    [SerializeField] private GameObject Light;
 
-    private float timer;
+    [SerializeField] private Transform LightSpawnPoint;
 
-    void Start()
+    public float SpawnRate = 5f;
+    public float StartPoint = 0f;
+
+    private void Update()
     {
-        flickerLight = GetComponent<Light>();
-    }
-
-    void Update()
-    {
-        timer -= Time.deltaTime;
-
-        if (timer <= 0f)
+        if(Input.GetKeyDown(KeyCode.Space))
         {
-            flickerLight.intensity = Random.Range(minIntensity, maxIntensity);
-            timer = flickerSpeed;
+            Instantiate(Light, transform.position, transform.rotation);
         }
-
-        if (flickerLight.intensity <=10f)
-        {
-            targetObject.SetActive(true);
-            Debug.Log("Object appear");
-        }
-        else
-        {
-            targetObject.SetActive(false);
-            Debug.Log("Object gone");
-        }
+        
     }
 }
