@@ -1,16 +1,31 @@
+using TMPro;
 using UnityEngine;
-using UnityEngine.UIElements;
 
 public class MusicManager : MonoBehaviour
 {
-    [Header("Music")]
-    public AudioSource musicSource;
-    public float bpm = 87f;
-    public int beatsPerBar = 3;
+    [Header("Song")]
+    public AudioSource song;
+    public BeatMap beatMap;
 
-    [Header("Hit Windows")]
-    public float perfectWindow = 0.1f;
-    public float goodWindow = 0.25f;
+    [Header("Input")]
+    public KeyCode hitKey = KeyCode.Space;
+
+    [Header("Timing Windows")]
+    public float perfectWindow = 0.05f;
+    public float goodWindow = 0.15f;
+
+    [Header("Scoring")]
+    public int perfectScore = 100;
+    public int goodScore = 50;
+
+    private int currentNote = 0;
+    private double songStartTime;
+    private bool songEnded;
+
+    private int score;
+    private int perfects;
+    private int goods;
+    private int misses;
 
     [Header("Material")]
     private Material originalMaterial;
@@ -18,132 +33,97 @@ public class MusicManager : MonoBehaviour
     public Material goodMaterial;
     public Material badMaterial;
     private Renderer circleRenderer;
-    
-    // Rhythm map (beat positions)
-    // 0 = first beat of song
-    // 1 = second beat
-    // 1.5 = offbeat
-    // etc.
-    public float[] noteBeats =
-    {
-        0f,
-        0.1f,
-        0.2f,
 
-
-        0.3f,
-        0.4f,
-        0.5f,
-        1f,
-
-
-        2f,
-        3f,
-        4f,
-
-        5f,
-        6.5f,
-        7f,
-
-        8f,
-        9f,
-        10f,
-
-        11f,
-        12.5f,
-        13f,
-
-        14f,
-        15f,
-        16f,
-
-        17f,
-        18f,
-
-        20f,
-        21.5f,
-        22f,
-
-        23f,
-        24f,
-        25f,
-
-        26f,
-
-        29f,
-
-
-    };
-   
-    
-
-    private float[] noteTimes;
-    private int nextHitNote = 0;
-    
+    [SerializeField] private TextMeshProUGUI TextVisuals;
 
     void Start()
     {
-        GenerateNoteTimes();
+        songStartTime = AudioSettings.dspTime + 1.0;
+        song.PlayScheduled(songStartTime);
 
         circleRenderer = GetComponent<Renderer>();
         originalMaterial = circleRenderer.material;
+
+            }
+
+    public void Log(string message)
+    {
+        TextVisuals.text = message;
+        Debug.Log(message);
     }
 
     void Update()
     {
-        
+        if (songEnded)
+            return;
 
-        if (Input.GetKeyDown(KeyCode.Space))
+        double songTime = AudioSettings.dspTime - songStartTime;
+
+        HandleMisses(songTime);
+        HandleInput(songTime);
+
+        if (!song.isPlaying &&
+            AudioSettings.dspTime > songStartTime + song.clip.length)
         {
-            CheckHit();
-        }
-    }
-
-    void GenerateNoteTimes()
-    {
-        float secondsPerBeat = 60f / bpm;
-        
-        noteTimes = new float[noteBeats.Length];
-
-        for (int i = 0; i < noteBeats.Length; i++)
-        {
-            noteTimes[i] = noteBeats[i] * secondsPerBeat;
-            
+            EndSong();
         }
     }
 
     
-
-    void CheckHit()
+    void HandleInput(double songTime)
     {
-        if (nextHitNote >= noteTimes.Length)
+        if (!Input.GetKeyDown(hitKey))
             return;
 
-        float currentTime = musicSource.time;
+        if (currentNote >= beatMap.noteTimes.Length)
+            return;
 
-        float difference =
-            Mathf.Abs(currentTime - noteTimes[nextHitNote]);
+        float noteTime = beatMap.noteTimes[currentNote];
+        float difference = Mathf.Abs((float)songTime - noteTime);
 
         if (difference <= perfectWindow)
         {
-            Debug.Log("PERFECT!");
-            nextHitNote++;
-
+            score += perfectScore;
+            perfects++;
             circleRenderer.material = perfectMaterial;
             Invoke("ResetMaterial", 0.2f);
+            
+            Log("PERFECT");
+
+            currentNote++;
         }
         else if (difference <= goodWindow)
         {
-            Debug.Log("GOOD!");
-            nextHitNote++;
+            score += goodScore;
+            goods++;
             circleRenderer.material = goodMaterial;
             Invoke("ResetMaterial", 0.2f);
+            Log("GOOD");
+
+            currentNote++;
         }
-        else
+    }
+
+    void HandleMisses(double songTime)
+    {
+        while (currentNote < beatMap.noteTimes.Length)
         {
-            Debug.Log("MISS!");
-            circleRenderer.material = badMaterial;
-            Invoke("ResetMaterial", 0.2f);
+            float noteTime = beatMap.noteTimes[currentNote];
+
+            if (songTime > noteTime + goodWindow)
+            {
+                misses++;
+                circleRenderer.material = badMaterial;
+                Invoke("ResetMaterial", 0.2f);
+               
+                Log("MISS");
+
+                currentNote++;
+            }
+            else
+            {
+                break;
+            }
         }
     }
 
@@ -151,4 +131,35 @@ public class MusicManager : MonoBehaviour
     {
         circleRenderer.material = originalMaterial;
     }
+
+
+void EndSong()
+    {
+        songEnded = true;
+
+        int totalNotes = beatMap.noteTimes.Length;
+        int successfulHits = perfects + goods;
+
+        float accuracy =
+            ((float)successfulHits / totalNotes) * 100f;
+
+        Log("====== RESULTS ======" +
+            "Score: " + score +
+            "Perfects: " + perfects +
+            "Goods: "  + goods +
+            "Misses: " + misses +
+            "Accuracy: " + accuracy.ToString("F1") + "%");
+       
+
+        if (accuracy >= 70f)
+        {
+            Log("YOU WIN!");
+        }
+        else
+        {
+            Log("YOU LOSE!");
+        }
+    }
+
+
 }
