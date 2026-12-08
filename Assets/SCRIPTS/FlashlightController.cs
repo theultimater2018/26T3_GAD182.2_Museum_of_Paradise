@@ -4,7 +4,7 @@ namespace KrishnamohanYagneswaran
 {
     public class FlashlightController : MonoBehaviour
     {
-        public Light flashlight;
+        public LightFlasah flashlight;
         public KeyCode toggleKey = KeyCode.F;
 
         void Update()
