@@ -2341,6 +2341,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: edd612641ffb9f6478556c441dfd0ee1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  flashlight: {fileID: 623793186}
+  minTime: 0.2
+  maxTime: 0.8
+  Timer: 60
+  LightAudio: {fileID: 0}
+  AS: {fileID: 0}
 --- !u!114 &623793190
 MonoBehaviour:
   m_ObjectHideFlags: 0

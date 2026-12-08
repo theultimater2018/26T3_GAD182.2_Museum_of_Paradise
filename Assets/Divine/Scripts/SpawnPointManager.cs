@@ -23,6 +23,7 @@ IEnumerator Instantiate()
         GameObject randomPositionObject = spawnPositions[randomNumber];
 
         Instantiate(spawnPrefab , randomPositionObject.transform.position , Quaternion.Euler(new Vector3(0, 180, 0)));
+        spawnPrefab.SetActive(true);
     }
 
 

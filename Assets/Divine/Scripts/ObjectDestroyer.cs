@@ -13,7 +13,7 @@ public class ObjectDestroyer : MonoBehaviour
     {
         if (hit.collider.CompareTag("Monster"))
         {
-            gameObject.SetActive(false);
+            Destroy(hit.collider.gameObject, 1f);
         }
     }
     }
