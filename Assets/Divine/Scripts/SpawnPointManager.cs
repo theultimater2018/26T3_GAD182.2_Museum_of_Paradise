@@ -11,12 +11,19 @@ public class SpawnPointManager : MonoBehaviour
  
  void Start()
  {
-    int randomNumber = Random.Range(0, spawnPositions.Length);
-
-    GameObject randomPositionObject = spawnPositions[randomNumber];
-
-     Instantiate(spawnPrefab , randomPositionObject.transform.position , Quaternion.Euler(new Vector3(0, 45, 0)));
+    StartCoroutine(Instantiate());
  }
+
+
+IEnumerator Instantiate()
+    {
+        yield return new WaitForSeconds(2f);
+        int randomNumber = Random.Range(0, spawnPositions.Length);
+
+        GameObject randomPositionObject = spawnPositions[randomNumber];
+
+        Instantiate(spawnPrefab , randomPositionObject.transform.position , Quaternion.Euler(new Vector3(0, 180, 0)));
+    }
 
 
 }
