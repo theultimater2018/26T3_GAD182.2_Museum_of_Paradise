@@ -15,8 +15,6 @@ public class SpawnPointManager : MonoBehaviour
 
  public float sceneTimer;
  
-
- bool isSpawning = false;
  
  void Start()
  {
