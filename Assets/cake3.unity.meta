@@ -1,11 +1,11 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 <<<<<<<< HEAD:Assets/cake3.unity.meta
 guid: 4aaeea8a1a92f5246a4b8f19bdadee68
+=======
+guid: 8c61e30594f54e545b4462bd0f030c4f
+>>>>>>> microgame/cake-3
 DefaultImporter:
-========
-guid: bd3c6a9dc7924354db8573eaf7b88158
-PrefabImporter:
->>>>>>>> develop:Assets/Thomas/ToxicGetaway/Assets/Background/Background.prefab.meta
   externalObjects: {}
   userData: 
   assetBundleName: 

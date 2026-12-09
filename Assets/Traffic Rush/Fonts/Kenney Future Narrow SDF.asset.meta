@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: eb5bd34f15d689c4c96de283ad54de28
+=======
+guid: cade9cec5980acf44b4b1eeff98cf318
+>>>>>>> microgame/cake-3
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 0

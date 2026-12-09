@@ -1,6 +1,10 @@
 fileFormatVersion: 2
 <<<<<<<< HEAD:Assets/Cake/Third.meta
+<<<<<<< HEAD
 guid: 7f87991822f04184ca6594f083cae681
+=======
+guid: 06d96eed1b8ab4348ab28013767218ce
+>>>>>>> microgame/cake-3
 ========
 guid: 0da12a403f402c342b6210aa84f56d17
 >>>>>>>> develop:Assets/Divine.meta
