@@ -200,6 +200,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ccf6d862c4789f4f95c5a8c29c3c4c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  objectDestroyerScript: {fileID: 623793190}
   spawnPositions:
   - {fileID: 897766296}
   - {fileID: 1592414250}
@@ -209,6 +210,7 @@ MonoBehaviour:
   - {fileID: 1522151860}
   spawnPrefab: {fileID: 3696153385545889811, guid: 3b654cb2d4a927a4db54b19d75155ade, type: 3}
   timer: 0
+  sceneTimer: 0
 --- !u!1 &130983473
 GameObject:
   m_ObjectHideFlags: 0
@@ -2320,7 +2322,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 623793183}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0094174445, y: 0.0057904394, z: -0.005656282, w: 0.99992293}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0.28736287, y: 0.26, z: 0.5799999}
   m_LocalScale: {x: 5.0729, y: 5.0729, z: 5.0729}
   m_ConstrainProportionsScale: 0
@@ -2436,7 +2438,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 623793183}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: edd612641ffb9f6478556c441dfd0ee1, type: 3}
   m_Name: 
@@ -2460,6 +2462,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   range: 20
+  isDestroyed: 0
 --- !u!82 &623793191
 AudioSource:
   m_ObjectHideFlags: 0

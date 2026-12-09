@@ -44,6 +44,21 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Main Hub.unity
     guid: 87349162bbc297b4db88032f23733377
+  - enabled: 1
+    path: Assets/Scenes/Flash Away.unity
+    guid: 9727a7a9633ceb64d914de19b859b5db
+  - enabled: 1
+    path: Assets/Divine/Scenes/ALIVE.unity
+    guid: 397510d96e972cf4da60ac439538b5c7
+  - enabled: 1
+    path: Assets/Divine/Scenes/FlashMainMenu.unity
+    guid: 8fb340656f92fc942818be14b290ad5c
+  - enabled: 1
+    path: Assets/Divine/Scenes/EnterIN.unity
+    guid: c8fc9a3055c0e5742a9cc8c4a61d6894
+  - enabled: 1
+    path: Assets/Divine/Scenes/WakeUp.unity
+    guid: 95bb558a57b925247bb15f6fae8f22a0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

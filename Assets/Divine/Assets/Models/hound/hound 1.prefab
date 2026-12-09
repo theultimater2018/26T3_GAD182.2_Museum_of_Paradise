@@ -430,6 +430,8 @@ GameObject:
   - component: {fileID: 719550759114356173}
   - component: {fileID: 829236803860982393}
   - component: {fileID: 6347656964709052299}
+  - component: {fileID: -5532078806451968725}
+  - component: {fileID: -9044017328393526708}
   m_Layer: 3
   m_Name: hound 1
   m_TagString: Monster
@@ -487,8 +489,46 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 20dab3a3433e9c7479d955b6c8513417, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  objectDestroyerScript: {fileID: 0}
   spawnPositions: []
   spawnPrefab: {fileID: 3696153385545889811}
+  timer: 0
+  sceneTimer: 0
+--- !u!95 &-5532078806451968725
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3696153385545889811}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9ab2b7ea2a3ec164f8278aa74632e1d4, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 1
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 1
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-9044017328393526708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3696153385545889811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ad3501776cb4bf4db1fb19a7294bcf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sceneToLoad: WakeUp
 --- !u!1 &3861144642167636771
 GameObject:
   m_ObjectHideFlags: 0

@@ -6,10 +6,15 @@ using System.Collections;
 
 public class SpawnPointManager : MonoBehaviour
 {
+
+    public ObjectDestroyer objectDestroyerScript;
  [SerializeField] public GameObject[] spawnPositions;
  [SerializeField] public GameObject spawnPrefab;
 
  public float timer;
+
+ public float sceneTimer;
+ 
 
  bool isSpawning = false;
  
@@ -18,19 +23,19 @@ public class SpawnPointManager : MonoBehaviour
     StartCoroutine(DelayedInstantiate());
 
     timer = 3;
+   
+    
  }
 
 
     void Update()
     {
         OnOff();
-        
+       
     }
         IEnumerator DelayedInstantiate()
     {
-        
-    
-        
+            
         yield return new WaitForSeconds(3f);
         int randomNumber = Random.Range(0, spawnPositions.Length);
 
@@ -42,11 +47,17 @@ public class SpawnPointManager : MonoBehaviour
 
     public void OnOff()
     {
-      if (timer <= 0)
+      if (timer <= 0 && objectDestroyerScript.isDestroyed == true)
         {
            
             StartCoroutine(DelayedInstantiate());
             timer = 3;
+            
+            
+        }
+
+        else if (timer <= 0 && objectDestroyerScript.isDestroyed == false)
+        {
             
         }
 
@@ -59,9 +70,13 @@ public class SpawnPointManager : MonoBehaviour
         {
             timer = 3;
         }
-    }
+    }}
 
-    
+       
+
+
+
+   
     
 
-}
+

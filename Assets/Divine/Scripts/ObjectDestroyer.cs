@@ -4,7 +4,7 @@ public class ObjectDestroyer : MonoBehaviour
 {
     [SerializeField] private float range = 20f;
     
-    
+    public bool isDestroyed = false;
     private void Update()
     {
         Debug.DrawRay(transform.position, transform.forward * range, Color.red);
@@ -14,6 +14,7 @@ public class ObjectDestroyer : MonoBehaviour
         if (hit.collider.CompareTag("Monster"))
         {
             Destroy(hit.collider.gameObject, 1f);
+            isDestroyed = true;
         }
     }
     }
