@@ -7,11 +7,12 @@ TagManager:
   - wall
   - car
   - Ground
+  - Monster
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Monster
   - Water
   - UI
   - Base
