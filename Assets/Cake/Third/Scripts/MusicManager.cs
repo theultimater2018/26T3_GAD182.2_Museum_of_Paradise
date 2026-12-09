@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MusicManager : MonoBehaviour
 {
@@ -153,10 +154,12 @@ void EndSong()
 
         if (accuracy >= 70f)
         {
+            SceneManager.LoadSceneAsync("CakeWin");
             Log("YOU WIN!");
         }
         else
         {
+            SceneManager.LoadSceneAsync("CakeGameOver");
             Log("YOU LOSE!");
         }
     }
