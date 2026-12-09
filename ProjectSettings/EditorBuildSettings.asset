@@ -59,6 +59,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/PlatformerScenes/GameOverPlatformer.unity
     guid: f9fe03a9e114b89459a72e5ba3ce53b4
+  - enabled: 1
+    path: Assets/Scenes/Cake Shake/CakeControl.unity
+    guid: 306b2fd1c01b12b4ea731d999970a46e
+  - enabled: 1
+    path: Assets/Scenes/Cake Shake/cake3.unity
+    guid: 325b42d57cbe5dc42a4e7257f9f773ba
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
