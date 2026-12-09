@@ -1,6 +1,10 @@
 fileFormatVersion: 2
 <<<<<<<< HEAD:Assets/Cake/Third/Scripts.meta
+<<<<<<< HEAD
+guid: a2886d5f97a764644a9f63094f6dd9fe
+=======
 guid: 2e46c1306b4379546b647f8386a92d2c
+>>>>>>> microgame/cake-3
 ========
 guid: b4e9f8276106156428dadcb72f6ca6a2
 >>>>>>>> develop:Assets/Thomas/ToxicGetaway/Scripts.meta

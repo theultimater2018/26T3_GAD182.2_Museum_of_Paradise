@@ -1,9 +1,5 @@
 fileFormatVersion: 2
-<<<<<<<< HEAD:Assets/cake3.meta
-guid: e8ddac487f165dd40bfc6bb0eaeb5373
-========
-guid: f88cf986f7bebe84f846ec0763346786
->>>>>>>> develop:Assets/Hub Area.meta
+guid: 3552ac0f9b00eba49b16836cd51316f3
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}

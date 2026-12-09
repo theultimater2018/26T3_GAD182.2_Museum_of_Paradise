@@ -1,5 +1,10 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
+<<<<<<<< HEAD:Assets/cake3.unity.meta
+guid: 4aaeea8a1a92f5246a4b8f19bdadee68
+=======
 guid: 8c61e30594f54e545b4462bd0f030c4f
+>>>>>>> microgame/cake-3
 DefaultImporter:
   externalObjects: {}
   userData: 
