@@ -16,7 +16,7 @@ namespace ToxicGetaway
         {
             startPosition = transform.position;
 
-            damage = playerStatsScript.maxHP;
+            damage = 5;
         }
 
         void Update()

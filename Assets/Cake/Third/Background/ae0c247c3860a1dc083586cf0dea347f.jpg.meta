@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 3bf8b027eac90af47a254606a12e3428
+guid: bfc9c1c76fe47f94d85cb1c654231dbc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6461133008183276128
-    second: "Wallpaper MacBook \U0001F4BB\U0001F4BB_0"
+      213: -6290980294483597348
+    second: ae0c247c3860a1dc083586cf0dea347f_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Wallpaper MacBook \U0001F4BB\U0001F4BB_0"
+      name: ae0c247c3860a1dc083586cf0dea347f_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 736
-        height: 414
+        width: 1200
+        height: 675
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0ad4fa8f2c17556a0800000000000000
-      internalID: -6461133008183276128
+      spriteID: cd7a252d0c2f1b8a0800000000000000
+      internalID: -6290980294483597348
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Wallpaper MacBook \U0001F4BB\U0001F4BB_0": -6461133008183276128
+      ae0c247c3860a1dc083586cf0dea347f_0: -6290980294483597348
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
