@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Cake/Third/Background/Happy Birthday.mp3.meta
+<<<<<<< HEAD
+guid: 685e2589bd29b1d408c7fdf59bef6033
+=======
+guid: 89d9da575e9b331419905710038accb9
+>>>>>>> microgame/cake-3
+========
+guid: 40bfae6f4042fbf4c8e3e739736a718e
+>>>>>>>> develop:Assets/Thomas/ToxicGetaway/SFX/urais BGM1.mp3.meta
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 8
+  defaultSettings:
+    serializedVersion: 2
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 1
+    quality: 1
+    conversionMode: 0
+    preloadAudioData: 0
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,5 +1,13 @@
 fileFormatVersion: 2
-guid: ccb2c035d71c2e84fab7c2f631a07196
+<<<<<<< HEAD
+guid: 36c3533b77ecc5349a7460c49b4786ab
+=======
+<<<<<<< HEAD
+guid: 36c3533b77ecc5349a7460c49b4786ab
+=======
+guid: c2d9175c8c18a20498fbe9759c980206
+>>>>>>> microgame/cake-3
+>>>>>>> develop
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}

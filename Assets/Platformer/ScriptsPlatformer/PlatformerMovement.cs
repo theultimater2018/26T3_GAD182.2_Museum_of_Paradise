@@ -25,6 +25,7 @@ public class PlatformerMovement : MonoBehaviour
         if (context.performed && IsGrounded())
         {
             playerRigidbody.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+            PlatformerSystem.OnPlayerJump?.Invoke();
             // Debug.Log("Jump" + context.phase);
         }
     }
@@ -67,6 +68,19 @@ public class PlatformerMovement : MonoBehaviour
         playerRigidbody.linearVelocity = new Vector2(moveInput * speed, playerRigidbody.linearVelocity.y);
         animator.SetFloat("xVelocity", Math.Abs(playerRigidbody.linearVelocityX));
         FlipSprite();
+        //If the player is moving, play the movement sound
+    }
+    private void Update()
+    {
+        if (moveInput != 0)
+        {
+            PlatformerSystem.OnPlayerMove?.Invoke();
+        }
+
+        if (!IsGrounded() || moveInput == 0)
+        {
+            PlatformerSystem.OnPlayerStopMove?.Invoke();
+        }
     }
 
     private void OnDrawGizmos()
