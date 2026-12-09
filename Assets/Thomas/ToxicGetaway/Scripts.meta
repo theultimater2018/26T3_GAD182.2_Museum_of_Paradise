@@ -1,5 +1,13 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Cake/Third/Scripts.meta
+<<<<<<< HEAD
+guid: 22e3dcbebae12b6499cac63203943102
+=======
+guid: a8bc0c6c9714501478d82b10d54323ba
+>>>>>>> microgame/cake-3
+========
 guid: b4e9f8276106156428dadcb72f6ca6a2
+>>>>>>>> develop:Assets/Thomas/ToxicGetaway/Scripts.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}

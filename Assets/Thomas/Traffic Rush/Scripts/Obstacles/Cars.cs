@@ -4,6 +4,8 @@ namespace TrafficRush
 {
     public class Cars : MonoBehaviour
     {
+
+        public CamShakey camShakey; // Reference to the CamShakey script
         public Vector3 moveDirection = Vector3.right; // Direction to move
         public float moveSpeed = 5f;                  // Units per second
         public float moveDuration = 2f;               // Time to move before reset
@@ -43,6 +45,7 @@ namespace TrafficRush
             if (collision.gameObject.CompareTag("Player"))
             {
                 collision.transform.position = playerLocation.position;
+                camShakey.StartShake();
             }
         }
     }
