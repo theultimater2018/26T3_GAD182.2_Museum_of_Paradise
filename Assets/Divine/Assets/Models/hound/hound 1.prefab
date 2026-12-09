@@ -429,6 +429,7 @@ GameObject:
   m_Component:
   - component: {fileID: 719550759114356173}
   - component: {fileID: 829236803860982393}
+  - component: {fileID: 6347656964709052299}
   m_Layer: 3
   m_Name: hound 1
   m_TagString: Monster
@@ -474,6 +475,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.2648209, y: 3.097037, z: 5.970223}
   m_Center: {x: -0.008350313, y: 1.0485193, z: -0.23927426}
+--- !u!114 &6347656964709052299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3696153385545889811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20dab3a3433e9c7479d955b6c8513417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spawnPositions: []
+  spawnPrefab: {fileID: 3696153385545889811}
 --- !u!1 &3861144642167636771
 GameObject:
   m_ObjectHideFlags: 0

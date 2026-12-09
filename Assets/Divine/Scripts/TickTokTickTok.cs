@@ -17,7 +17,8 @@ public class TickTokTickTok : MonoBehaviour
         else
         {
             timeValue = 0;
-            // load lose screen
+            Debug.Log("Load the Win scene");
+            SceneManager.LoadScene("ALIVE");
         }
 
         DisplayTimer(timeValue);

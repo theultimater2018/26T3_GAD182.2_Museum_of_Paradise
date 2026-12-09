@@ -6,25 +6,62 @@ using System.Collections;
 
 public class SpawnPointManager : MonoBehaviour
 {
- public GameObject[] spawnPositions;
+ [SerializeField] public GameObject[] spawnPositions;
  [SerializeField] public GameObject spawnPrefab;
+
+ public float timer;
+
+ bool isSpawning = false;
  
  void Start()
  {
-    StartCoroutine(Instantiate());
+    StartCoroutine(DelayedInstantiate());
+
+    timer = 3;
  }
 
 
-IEnumerator Instantiate()
+    void Update()
     {
-        yield return new WaitForSeconds(2f);
+        OnOff();
+        
+    }
+        IEnumerator DelayedInstantiate()
+    {
+        
+    
+        
+        yield return new WaitForSeconds(3f);
         int randomNumber = Random.Range(0, spawnPositions.Length);
 
         GameObject randomPositionObject = spawnPositions[randomNumber];
-
-        Instantiate(spawnPrefab , randomPositionObject.transform.position , Quaternion.Euler(new Vector3(0, 180, 0)));
-        spawnPrefab.SetActive(true);
+        GameObject spawnInstance = Instantiate(spawnPrefab , randomPositionObject.transform.position , Quaternion.Euler(new Vector3(0, 180, 0)));
+        
+        Destroy(spawnInstance, 10f);
     }
 
+    public void OnOff()
+    {
+      if (timer <= 0)
+        {
+           
+            StartCoroutine(DelayedInstantiate());
+            timer = 3;
+            
+        }
+
+        if (timer > 0)
+        {
+            timer -= Time.deltaTime;
+        }
+
+        if (timer == 0)
+        {
+            timer = 3;
+        }
+    }
+
+    
+    
 
 }
