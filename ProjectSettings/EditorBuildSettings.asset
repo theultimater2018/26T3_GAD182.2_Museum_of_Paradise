@@ -74,6 +74,21 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Cake Shake/CakeWin.unity
     guid: 5531f3d2d1102c248ad4993ba1319f43
+  - enabled: 1
+    path: Assets/Scenes/FlashAway/FlashMainMenu.unity
+    guid: 8fb340656f92fc942818be14b290ad5c
+  - enabled: 1
+    path: Assets/Scenes/FlashAway/Flash Away.unity
+    guid: 9727a7a9633ceb64d914de19b859b5db
+  - enabled: 1
+    path: Assets/Scenes/FlashAway/FlashAwayCountDown.unity
+    guid: 17f69530a1dbafd43aecc99eed5ed033
+  - enabled: 1
+    path: Assets/Scenes/FlashAway/WakeUp.unity
+    guid: efd1123422c5d63409e3bc526eca4402
+  - enabled: 1
+    path: Assets/Scenes/FlashAway/ALIVE.unity
+    guid: c82dac09ad7dd0a4db0abd5192ac9e43
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
