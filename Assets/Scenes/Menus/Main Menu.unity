@@ -1534,7 +1534,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: V0.1
+  m_text: V0.3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b0f10d8a466091c47af6d05948b1b648, type: 2}
   m_sharedMaterial: {fileID: -1615821637255724881, guid: b0f10d8a466091c47af6d05948b1b648, type: 2}
